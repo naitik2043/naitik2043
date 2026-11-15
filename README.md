@@ -33,52 +33,69 @@
 </p>
 
 ---
-
 <!-- ==================== ABOUT ME ==================== -->
 
 # 💫 About Me
 
-I'm a Computer Science & Engineering undergraduate at **KIET Deemed to be University (2024–2028)**, passionate about building practical software products and exploring the intersection of software engineering and artificial intelligence.
+```python
+class NaitikGupta:
 
-I enjoy transforming ideas into working applications by combining problem-solving, software development, machine learning, and modern AI technologies.
+    def __init__(self):
+        self.role = "Computer Science & Engineering Student"
 
-My focus is on developing intelligent applications, engineering reliable software systems, and applying emerging technologies to solve real-world problems.
+        self.technologies = [
+            "Python",
+            "C++",
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Node.js",
+            "TensorFlow & Keras"
+        ]
+
+        self.interests = [
+            "Artificial Intelligence & Machine Learning",
+            "Generative AI & AI Agents",
+            "Data Science & Deep Learning",
+            "Software Engineering"
+        ]
+
+        self.current_focus = [
+            "Building AI-powered applications",
+            "AI Agent Governance",
+            "Full-Stack Product Development",
+            "Applied Machine Learning"
+        ]
+
+```
 
 ### 👨‍💻 What I Do
 
-- 🤖 **Applied AI & Machine Learning:** Developing intelligent applications using Python, TensorFlow, Keras, computer vision, and machine learning techniques.
-- 🧠 **Generative AI & AI Agents:** Exploring LLM-powered applications, agent workflows, governance, human-in-the-loop systems, and responsible AI.
-- 🌐 **Software Engineering:** Building practical applications with maintainable architecture, reliable APIs, and user-focused design.
+- 🤖 **Applied AI & Machine Learning:** Building intelligent applications using Python, TensorFlow, Keras, Computer Vision, and machine learning techniques.
+- 🧠 **Generative AI & AI Agents:** Exploring LLM-powered applications, agent workflows, deterministic policy enforcement, and human-in-the-loop systems.
 - ⚛️ **Full-Stack Development:** Developing responsive applications using React, Next.js, TypeScript, Node.js, and Flask.
-- 📊 **Data Science:** Working with Python, statistics, data preprocessing, exploratory data analysis, and machine learning workflows.
-- 🧩 **Problem Solving:** Solved **900+ DSA problems** across LeetCode, CodeChef, and Codeforces.
-
-### 🚀 Currently Building
-
-| Project | Description |
-|---|---|
-| 🛡️ **Abhed** | An AI Agent Governance Gateway featuring deterministic policy enforcement, human approvals, and a signed, tamper-evident audit ledger. |
-| 🏙️ **NagriVanta** | A civic-tech platform connecting residents and municipal teams through structured issue reporting, AI-assisted classification, and case management. |
-| 🎵 **MannKiDhun** | A mood-based music discovery application combining optional expression-based suggestions, computer vision, and personalized music exploration. |
+- 📊 **Data Science:** Exploring Python, statistics, data preprocessing, exploratory data analysis, and predictive modeling.
+- 🧩 **Problem Solving:** Regularly solving algorithmic problems and participating in coding contests to strengthen my problem-solving skills.
+- 📚 **Continuous Learning:** Maintaining a [50+ notebook Data Science & Machine Learning collection](https://github.com/naitik2043/data-science-journey).
 
 ### 🏆 Professional Highlights
 
-- ☁️ AWS Certified Cloud Practitioner (CLF-C02) — **967/1000**.
-- 🥇 CodeX 3.0 Hack Arena — **First Place, PS-5**.
-- 🌟 Best Innovators Award — CodeX 3.0.
-- ⭐ LeetCode Knight — **1740 Peak Contest Rating**.
-- 🧩 **900+ DSA Problems Solved** across multiple platforms.
-- 💼 Completed a 60-hour National Internship Program conducted in collaboration with Pegasystems, SmartBridge, and AICTE NEAT Cell.
+- ☁️ **AWS Certified Cloud Practitioner (CLF-C02)** — Scored 967/1000.
+- 🥇 **CodeX 3.0 Hack Arena — First Place (PS-5)**.
+- 🌟 **Best Innovators Award** — CodeX 3.0.
+- ⭐ **LeetCode Knight** — Peak Contest Rating: 1740.
+- 💼 Completed a **60-hour National Internship Program** conducted in collaboration with Pegasystems, SmartBridge, and AICTE NEAT Cell.
 
-### 🎯 Career Interests
+---
 
-Actively interested in internship opportunities across:
+# 🎓 Education
 
-- Artificial Intelligence & Machine Learning
-- Applied AI & Generative AI
-- AI Agent Engineering
-- Data Science & Deep Learning
-- Software Engineering & Full-Stack Development
+### Bachelor of Technology (B.Tech) in Computer Science
+
+**KIET Deemed to be University, Ghaziabad, Uttar Pradesh**
+
+- **Duration:** 2024 – 2028
+- **Expected Graduation:** 2028
 
 ---
 
@@ -94,13 +111,13 @@ Technologies, frameworks, and tools I use to build software applications, develo
 
 <h3>💻 Programming Languages</h3>
 
-<img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,html,css&perline=6" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=cpp,py,js,ts,html,css&perline=6" alt="Programming Languages"/>
 
 <h3>🎨 Frontend Development</h3>
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,vite&perline=5" alt="Frontend Technologies"/>
 
-<p>React Router • Framer Motion • GSAP</p>
+<p>React Native • Expo • React Router • Framer Motion • GSAP</p>
 
 <h3>⚙️ Backend Development</h3>
 
@@ -126,11 +143,9 @@ Technologies, frameworks, and tools I use to build software applications, develo
 
 <h3>🛠️ Developer Tools & Platforms</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel&perline=5" alt="Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=4" alt="Developer Tools"/>
 
 <p><strong>Cloud & Deployment:</strong> AWS • Vercel • Render</p>
-
-<p><strong>Development Tools:</strong> Git • GitHub • VS Code • Linux</p>
 
 </div>
 
@@ -141,7 +156,7 @@ Technologies, frameworks, and tools I use to build software applications, develo
 <h1>🚀 Featured Projects</h1>
 
 <p>
-A selection of projects demonstrating my experience in artificial intelligence, machine learning, AI-agent engineering, full-stack development, and practical software engineering.
+A curated selection of projects showcasing my experience in Applied AI, Machine Learning, AI Agent Engineering, Data Science, and Full-Stack Software Development.
 </p>
 
 <table>
@@ -149,43 +164,51 @@ A selection of projects demonstrating my experience in artificial intelligence, 
 
 <td width="50%" valign="top">
 
-<h2>🎵 MannKiDhun</h2>
+<h2>🏙️ NagriVanta</h2>
 
-<p><strong>Mood-Based Music Discovery Application</strong></p>
+<p><strong>AI-Assisted Civic Issue Reporting & Resolution Platform</strong></p>
 
 <p>
-An open-source music discovery application combining mood-based recommendations, optional expression-based suggestions, and personalized music exploration through a React frontend and Python Flask backend.
+A civic-tech platform designed to connect residents and municipal teams through structured issue reporting, location-aware submissions, case tracking, and role-based workflows. Its initial pilot focuses on Ghaziabad and Noida, Uttar Pradesh.
 </p>
 
 <h3>⚡ Key Features</h3>
 
 <ul>
-  <li>Manual mood selection and discovery.</li>
-  <li>Optional five-frame expression-based check-in.</li>
-  <li>Camera access remains disabled by default.</li>
-  <li>MediaPipe and OpenCV-based frame processing.</li>
-  <li>Personalized music exploration using language, genre, and artist preferences.</li>
-  <li>Natural-language music assistant.</li>
-  <li>Track saving, playlist creation, and listening history.</li>
-  <li>Responsive interface with light and dark themes.</li>
+  <li>Resident issue reporting through web and mobile applications.</li>
+  <li>Photo, video, and location-based submissions.</li>
+  <li>Case tracking with reference IDs and progress milestones.</li>
+  <li>Staff dashboards, case assignment, and SLA tracking.</li>
+  <li>Offline report preparation and synchronization.</li>
+  <li>AI-assisted issue classification and prioritization.</li>
+  <li>Local language classification for English, Hindi, and Hinglish.</li>
+  <li>Optional Gemini-powered analysis.</li>
+  <li>Open311-compatible endpoints and public information features.</li>
 </ul>
 
 <h3>⚙️ Tech Stack</h3>
 
 <p>
-React 18 • Vite • Tailwind CSS • Python • Flask • SQLite • MediaPipe Holistic • OpenCV • TensorFlow • Keras
+React • Vite • Tailwind CSS • Node.js • Express.js • MongoDB • Mongoose • React Native • Expo • Leaflet • React Leaflet • Recharts • Zod • JWT • bcrypt • Helmet • Google Gemini API (Optional)
 </p>
 
-<p><strong>Note:</strong> Music playback uses YouTube links and embeds. Expression scores are experimental suggestions, not calibrated or validated emotion measurements.</p>
+<p>
+<strong>AI Approach:</strong>
+Local language classification, explainable rules, and optional Gemini analysis. AI-generated suggestions remain advisory and require human review.
+</p>
 
 <h3>🔗 Project Links</h3>
 
-<a href="https://mannkidhun.onrender.com/">
-  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=render"/>
+<a href="https://nagrivanta-web-topaz.vercel.app/">
+  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel" alt="NagriVanta Live Demo"/>
 </a>
 
-<a href="https://github.com/naitik2043/MannKiDhun">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
+<a href="https://github.com/naitik2043/NagriVanta">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="NagriVanta Source Code"/>
+</a>
+
+<a href="https://nagrivanta-api-iota.vercel.app/api/docs">
+  <img src="https://img.shields.io/badge/API%20Documentation-008080?style=for-the-badge" alt="NagriVanta API Documentation"/>
 </a>
 
 </td>
@@ -194,7 +217,7 @@ React 18 • Vite • Tailwind CSS • Python • Flask • SQLite • MediaPipe
 
 <h2>🛡️ Abhed</h2>
 
-<p><strong>AI Agent Governance Gateway</strong></p>
+<p><strong>AI Agent Governance & Human Accountability Gateway</strong></p>
 
 <p>
 An accountability layer for AI agents that evaluates actions against deterministic policies, routes high-risk operations for human approval, and records decisions in a signed, tamper-evident audit ledger.
@@ -222,11 +245,11 @@ Next.js • TypeScript • Node.js • Supabase • PostgreSQL • JavaScript SD
 <h3>🔗 Project Links</h3>
 
 <a href="https://abhed.vercel.app">
-  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel"/>
+  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel" alt="Abhed Live Demo"/>
 </a>
 
 <a href="https://github.com/naitik2043/Abhed">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="Abhed Source Code"/>
 </a>
 
 </td>
@@ -237,51 +260,96 @@ Next.js • TypeScript • Node.js • Supabase • PostgreSQL • JavaScript SD
 
 <td width="50%" valign="top">
 
-<h2>🏙️ NagriVanta</h2>
+<h2>🎵 MannKiDhun</h2>
 
-<p><strong>Civic Issue Reporting & Resolution Platform</strong></p>
+<p><strong>Mood-Based Music Discovery Application with Optional Expression Check-In</strong></p>
 
 <p>
-A civic-tech platform connecting residents and municipal teams through structured issue reporting, case tracking, and role-based workflows. Its initial pilot focuses on Ghaziabad and Noida, Uttar Pradesh.
+A music discovery application that combines manual mood selection, optional expression-based suggestions, and personalized preferences to help users explore music that matches their listening interests.
+</p>
+
+<p>
+<strong>Model Transparency:</strong>
+Music playback uses YouTube links and embeds rather than a native streaming service. Expression scores are uncalibrated suggestions, not validated emotion measurements. Model performance has not yet been established on a labeled, subject-separated evaluation dataset.
 </p>
 
 <h3>⚡ Key Features</h3>
 
 <ul>
-  <li>Resident issue reporting through web and mobile applications.</li>
-  <li>Photo, video, and location-based submissions.</li>
-  <li>Case tracking with reference IDs and progress milestones.</li>
-  <li>Staff dashboards, case assignment, and SLA tracking.</li>
-  <li>Offline report preparation and synchronization.</li>
-  <li>AI-assisted classification and prioritization.</li>
-  <li>Local language classification for English, Hindi, and Hinglish.</li>
-  <li>Optional Gemini-powered analysis.</li>
-  <li>Open311-compatible endpoints and public information features.</li>
+  <li>Manual mood selection and music discovery.</li>
+  <li>Optional five-frame expression-based check-in.</li>
+  <li>Camera access remains disabled by default.</li>
+  <li>MediaPipe and OpenCV-based frame processing.</li>
+  <li>Personalized music exploration using language, genre, and artist preferences.</li>
+  <li>Natural-language music assistant.</li>
+  <li>Track saving, playlist creation, and listening history.</li>
+  <li>Responsive interface with light and dark themes.</li>
 </ul>
 
 <h3>⚙️ Tech Stack</h3>
 
 <p>
-React • Vite • Tailwind CSS • Node.js • Express.js • MongoDB • Mongoose • React Native • Expo • Leaflet • JWT • Google Gemini API (Optional)
+React 18 • Vite • Tailwind CSS • Python • Flask • SQLite • MediaPipe Holistic • OpenCV • TensorFlow • Keras
 </p>
-
-<p><strong>AI Approach:</strong> Local language classification, explainable rules, and optional Gemini analysis. AI suggestions remain advisory and require human review.</p>
 
 <h3>🔗 Project Links</h3>
 
-<a href="https://nagrivanta-web-topaz.vercel.app/">
-  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel"/>
+<a href="https://mannkidhun.onrender.com/">
+  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=render" alt="MannKiDhun Live Demo"/>
 </a>
 
-<a href="https://github.com/naitik2043/NagriVanta">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://nagrivanta-api-iota.vercel.app/api/docs">
-  <img src="https://img.shields.io/badge/API%20Documentation-008080?style=for-the-badge"/>
+<a href="https://github.com/naitik2043/MannKiDhun">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="MannKiDhun Source Code"/>
 </a>
 
 </td>
+
+<td width="50%" valign="top">
+
+<h2>📊 Data Science Journey</h2>
+
+<p><strong>Data Science, Machine Learning & Deep Learning Repository</strong></p>
+
+<p>
+A structured learning repository documenting my journey through Data Science, Machine Learning, Deep Learning, and Artificial Intelligence. It brings together organized Jupyter notebooks, practical implementations, learning notes, datasets, and mini projects.
+</p>
+
+<h3>⚡ Key Highlights</h3>
+
+<ul>
+  <li>Structured Python programming fundamentals.</li>
+  <li>Numerical computing and data manipulation using NumPy and Pandas.</li>
+  <li>Data visualization with Matplotlib and Seaborn.</li>
+  <li>Data collection using Requests and BeautifulSoup.</li>
+  <li>Probability distributions and statistical foundations.</li>
+  <li>Machine Learning fundamentals and Scikit-Learn implementations.</li>
+  <li>Deep Learning and neural networks using TensorFlow and Keras.</li>
+  <li>Flask-based web development for Data Science applications.</li>
+  <li>Hands-on projects including House Price Prediction, Iris Classification, Smartphone Prediction, and MNIST Digit Classification.</li>
+</ul>
+
+<h3>⚙️ Tech Stack</h3>
+
+<p>
+Python • NumPy • Pandas • Matplotlib • Seaborn • Scikit-Learn • TensorFlow • Keras • Flask • Jupyter Notebook
+</p>
+
+<p>
+<strong>Learning Focus:</strong>
+Data Analysis • Data Preprocessing • Exploratory Data Analysis • Machine Learning • Deep Learning • Neural Networks • Model Evaluation
+</p>
+
+<h3>🔗 Project Links</h3>
+
+<a href="https://github.com/naitik2043/data-science-journey">
+  <img src="https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github" alt="Data Science Journey Repository"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -313,18 +381,14 @@ React • Vite • JavaScript • Tailwind CSS • GSAP • React Three Fiber �
 <h3>🔗 Project Links</h3>
 
 <a href="https://naitikgupta.vercel.app">
-  <img src="https://img.shields.io/badge/Live%20Portfolio-000000?style=for-the-badge&logo=vercel"/>
+  <img src="https://img.shields.io/badge/Live%20Portfolio-000000?style=for-the-badge&logo=vercel" alt="Portfolio Live Website"/>
 </a>
 
 <a href="https://github.com/naitik2043/naitik-portfolio">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="Portfolio Source Code"/>
 </a>
 
 </td>
-
-</tr>
-
-<tr>
 
 <td width="50%" valign="top">
 
@@ -358,46 +422,11 @@ React • Vite • Redux Toolkit • React Router DOM • Tailwind CSS • JavaS
 <h3>🔗 Project Links</h3>
 
 <a href="https://paste-app-wine.vercel.app/">
-  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel"/>
+  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel" alt="PasteApp Live Demo"/>
 </a>
 
 <a href="https://github.com/naitik2043/Paste-App">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h2>🏫 ReUnix</h2>
-
-<p><strong>Alumni Connection Platform</strong></p>
-
-<p>
-An alumni networking frontend designed to connect students, alumni, and administrators through dedicated interfaces for mentorship, career opportunities, and events.
-</p>
-
-<h3>⚡ Key Features</h3>
-
-<ul>
-  <li>Student, alumni, and administrator dashboards.</li>
-  <li>Alumni networking interface.</li>
-  <li>Mentorship and job opportunity workflows.</li>
-  <li>Events interface.</li>
-  <li>Protected routes.</li>
-  <li>Responsive user interface.</li>
-</ul>
-
-<h3>⚙️ Tech Stack</h3>
-
-<p>
-React • TypeScript • React Router • Tailwind CSS
-</p>
-
-<h3>🔗 Project Links</h3>
-
-<a href="https://github.com/naitik2043/ReUnix">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="PasteApp Source Code"/>
 </a>
 
 </td>
@@ -407,12 +436,12 @@ React • TypeScript • React Router • Tailwind CSS
 
 ---
 
-### 📚 More Projects
+### 📚 Additional Projects & Repositories
 
 | Project | Description | Repository |
 |---|---|---|
-| 📊 **Data Science Journey** | A structured collection of 50+ Jupyter notebooks covering Python, NumPy, Pandas, statistics, data visualization, machine learning, and deep learning. | [GitHub](https://github.com/naitik2043/data-science-journey) |
-| 📈 **LeetCode Stats Visualizer** | A JavaScript application that retrieves and visualizes LeetCode statistics using its GraphQL API. | [GitHub](https://github.com/naitik2043/leetcode-stats-visualizer) |
+| 🏫 **ReUnix** | A React and TypeScript-based alumni networking frontend featuring student, alumni, and administrator dashboards, mentorship workflows, career opportunities, events, and protected routes. | [GitHub](https://github.com/naitik2043/ReUnix) |
+| 📈 **LeetCode Stats Visualizer** | A JavaScript application that retrieves and visualizes LeetCode statistics using the LeetCode GraphQL API. | [GitHub](https://github.com/naitik2043/leetcode-stats-visualizer) |
 | 💻 **Codeforces Practice** | A collection of competitive programming solutions and algorithmic problem-solving implementations. | [GitHub](https://github.com/naitik2043/Codeforces) |
 
 ---
@@ -422,39 +451,38 @@ React • TypeScript • React Router • Tailwind CSS
 <h1>🧩 Competitive Programming & DSA</h1>
 
 <p>
-I regularly practice Data Structures and Algorithms to strengthen my problem-solving abilities, algorithmic thinking, and programming fundamentals.
-</p>
-
-<p align="center">
-
-<a href="https://leetcode.com/u/Naitik_Gupta/">
-  <img src="https://img.shields.io/badge/LeetCode-Knight%20%7C%201740%20Peak-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.codechef.com/users/Naitik_Gupta">
-  <img src="https://img.shields.io/badge/CodeChef-2%20Star%20%7C%201461%20Peak-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-<a href="https://codeforces.com/profile/Naitik_Gupta">
-  <img src="https://img.shields.io/badge/Codeforces-1020%20Peak-blue?style=for-the-badge&logo=codeforces&logoColor=white"/>
-</a>
-
-<a href="https://codolio.com/profile/Naitik_Gupta">
-  <img src="https://img.shields.io/badge/Codolio-Complete%20Profile-success?style=for-the-badge"/>
-</a>
-
+I consistently practice Data Structures and Algorithms to strengthen my problem-solving skills,
+logical reasoning, algorithmic thinking, and programming fundamentals.
 </p>
 
 <div align="center">
 
-| 🧩 DSA Problems Solved | ⭐ LeetCode | 🍳 CodeChef | 💻 Codeforces |
-|:---:|:---:|:---:|:---:|
-| **900+** | **Knight · 1740** | **2-Star · 1461** | **1020 Peak** |
+<a href="https://leetcode.com/u/Naitik_Gupta/">
+  <img src="https://img.shields.io/badge/LeetCode-Knight%20%7C%20Peak%201740-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Knight - Peak Rating 1740"/>
+</a>
+
+<a href="https://www.codechef.com/users/Naitik_Gupta">
+  <img src="https://img.shields.io/badge/CodeChef-2%20Star%20%7C%20Peak%201461-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef 2 Star - Peak Rating 1461"/>
+</a>
+
+<a href="https://codeforces.com/profile/Naitik_Gupta">
+  <img src="https://img.shields.io/badge/Codeforces-Peak%20Rating%201020-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces - Peak Rating 1020"/>
+</a>
+
+<a href="https://codolio.com/profile/Naitik_Gupta">
+  <img src="https://img.shields.io/badge/Codolio-View%20All%20Profiles-2E8B57?style=for-the-badge" alt="View Complete Codolio Profile"/>
+</a>
 
 </div>
 
+### 📊 Problem-Solving Snapshot
+
+| DSA Problems Solved | Practice Platforms |
+|:---:|:---:|
+| **900+** | **LeetCode • CodeChef • Codeforces** |
+
 <p align="center">
-  <em>Continuously improving through contests, practice, and algorithmic problem solving.</em>
+  <em>Learning, competing, and improving — one problem at a time.</em>
 </p>
 
 ---
@@ -541,7 +569,9 @@ Conducted in collaboration with SmartBridge and AICTE NEAT Cell.
 
 # 🎯 Internship Opportunities
 
-I am actively seeking internship opportunities where I can contribute to real-world engineering projects, apply my problem-solving abilities, and gain practical experience working with software and AI-driven systems.
+I am actively seeking internship opportunities in **AI/ML, Applied AI, Generative AI, AI Agent Engineering, Data Science, and Software Engineering.**
+
+I am particularly interested in hands-on opportunities involving machine learning applications, LLM-powered solutions, AI agent workflows, and end-to-end product development.
 
 My preferred internship domains and target roles are:
 
