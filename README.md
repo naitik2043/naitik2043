@@ -262,44 +262,50 @@ Next.js • TypeScript • Node.js • Supabase • PostgreSQL • JavaScript SD
 
 <h2>🎵 MannKiDhun</h2>
 
-<p><strong>Mood-Based Music Discovery Application with Optional Expression Check-In</strong></p>
+<p><strong>AI-Assisted Mood-Based Music Discovery Platform</strong></p>
 
 <p>
-A music discovery application that combines manual mood selection, optional expression-based suggestions, and personalized preferences to help users explore music that matches their listening interests.
+MannKiDhun is a personalized music discovery platform that helps users explore music based on their mood, listening preferences, and musical interests. It combines manual mood selection, optional camera-based expression check-ins, and personalized recommendations within an interactive music experience.
 </p>
 
 <p>
-<strong>Model Transparency:</strong>
-Music playback uses YouTube links and embeds rather than a native streaming service. Expression scores are uncalibrated suggestions, not validated emotion measurements. Model performance has not yet been established on a labeled, subject-separated evaluation dataset.
+<strong>Model Transparency:</strong> Music playback relies on YouTube embeds and links rather than a native streaming service. Expression-based predictions are experimental, uncalibrated suggestions and should not be interpreted as validated emotion measurements. Model performance has not yet been evaluated on a labeled, subject-separated dataset.
 </p>
 
-<h3>⚡ Key Features</h3>
+<h3>✨ Features</h3>
 
 <ul>
-  <li>Manual mood selection and music discovery.</li>
-  <li>Optional five-frame expression-based check-in.</li>
-  <li>Camera access remains disabled by default.</li>
-  <li>MediaPipe and OpenCV-based frame processing.</li>
-  <li>Personalized music exploration using language, genre, and artist preferences.</li>
-  <li>Natural-language music assistant.</li>
-  <li>Track saving, playlist creation, and listening history.</li>
-  <li>Responsive interface with light and dark themes.</li>
+  <li><strong>Mood-Based Discovery:</strong> Discover music through manual mood selection.</li>
+  <li><strong>Expression Check-In:</strong> Optional five-frame camera-based expression analysis.</li>
+  <li><strong>Privacy-Conscious Camera Access:</strong> Camera access is disabled by default and requires user interaction.</li>
+  <li><strong>Expression Processing:</strong> Frame processing using MediaPipe and OpenCV.</li>
+  <li><strong>Personalized Recommendations:</strong> Explore music based on language, genre, artist, and listening preferences.</li>
+  <li><strong>AI Music Assistant:</strong> Interact with a natural-language assistant for music discovery.</li>
+  <li><strong>Personal Music Library:</strong> Save tracks, create playlists, and revisit listening history.</li>
+  <li><strong>Modern UI:</strong> Responsive interface with light and dark themes.</li>
 </ul>
 
-<h3>⚙️ Tech Stack</h3>
+<h3>🛠️ Tech Stack</h3>
 
-<p>
-React 18 • Vite • Tailwind CSS • Python • Flask • SQLite • MediaPipe Holistic • OpenCV • TensorFlow • Keras
-</p>
+<p><strong>Frontend</strong></p>
+<p>React 18 · Vite · Tailwind CSS</p>
 
-<h3>🔗 Project Links</h3>
+<p><strong>Backend</strong></p>
+<p>Python · Flask · SQLite</p>
+
+<p><strong>Machine Learning & Computer Vision</strong></p>
+<p>MediaPipe Holistic · OpenCV · TensorFlow · Keras</p>
+
+<h3>🌐 Live Demo</h3>
 
 <a href="https://mannkidhun.onrender.com/">
-  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=render" alt="MannKiDhun Live Demo"/>
+  <img src="https://img.shields.io/badge/Live%20Demo-Visit%20MannKiDhun-000000?style=for-the-badge&logo=render" alt="Visit MannKiDhun Live Demo"/>
 </a>
 
+<h3>📂 Repository</h3>
+
 <a href="https://github.com/naitik2043/MannKiDhun">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="MannKiDhun Source Code"/>
+  <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github" alt="MannKiDhun Source Code"/>
 </a>
 
 </td>
