@@ -150,13 +150,12 @@ Technologies, frameworks, and tools I use to build software applications, develo
 </div>
 
 ---
-
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
 <h1>🚀 Featured Projects</h1>
 
 <p>
-A curated selection of projects showcasing my experience in Applied AI, Machine Learning, AI Agent Engineering, Data Science, and Full-Stack Software Development.
+A curated selection of projects showcasing my experience in Full-Stack Development, Applied AI, Machine Learning, AI Agent Engineering, and Developer Productivity.
 </p>
 
 <table>
@@ -164,96 +163,64 @@ A curated selection of projects showcasing my experience in Applied AI, Machine 
 
 <td width="50%" valign="top">
 
-<h2>🏙️ NagriVanta</h2>
+<h2>📊 LeetMetric</h2>
+<p><strong>DSA Analytics & Developer Productivity Platform</strong></p>
 
+<img src="./Preview/LeetMetric.png" width="100%" alt="LeetMetric Preview"/>
+
+<p>
+A developer-focused workspace designed to improve problem-solving skills through coding profile analytics, structured DSA roadmaps, mistake journaling, and spaced-repetition revision.
+</p>
+
+<h3>⚡ Key Features</h3>
+<ul>
+  <li><strong>Coding Analytics:</strong> Track coding profiles, performance, and problem-solving progress.</li>
+  <li><strong>DSA Roadmaps:</strong> Follow structured learning paths for systematic interview preparation.</li>
+  <li><strong>Smart Revision:</strong> Maintain mistake journals and revisit problems using spaced repetition.</li>
+</ul>
+
+<h3>⚙️ Tech Stack</h3>
+<p>React • JavaScript • Node.js • Express.js • MongoDB</p>
+
+<h3>🔗 Project Links</h3>
+<a href="https://leetmetric-sooty.vercel.app">Live Demo</a> •
+<a href="https://github.com/naitik2043/leetmetric">Source Code</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h2>🏙️ NagriVanta</h2>
 <p><strong>AI-Assisted Civic Issue Reporting & Resolution Platform</strong></p>
+
+<img src="./Preview/NagriVanta.png" width="100%" alt="NagriVanta Preview"/>
 
 <p>
 A civic-tech platform designed to connect residents and municipal teams through structured issue reporting, location-aware submissions, case tracking, and role-based workflows. Its initial pilot focuses on Ghaziabad and Noida, Uttar Pradesh.
 </p>
 
 <h3>⚡ Key Features</h3>
-
 <ul>
-  <li>Resident issue reporting through web and mobile applications.</li>
-  <li>Photo, video, and location-based submissions.</li>
-  <li>Case tracking with reference IDs and progress milestones.</li>
-  <li>Staff dashboards, case assignment, and SLA tracking.</li>
-  <li>Offline report preparation and synchronization.</li>
-  <li>AI-assisted issue classification and prioritization.</li>
-  <li>Local language classification for English, Hindi, and Hinglish.</li>
-  <li>Optional Gemini-powered analysis.</li>
-  <li>Open311-compatible endpoints and public information features.</li>
+  <li><strong>Location-Aware Reporting:</strong> Submit civic issues with photos, videos, and geographical location through web and mobile applications.</li>
+  <li><strong>Case Management:</strong> Track complaints using reference IDs, progress milestones, staff dashboards, and SLA tracking.</li>
+  <li><strong>AI-Assisted Classification:</strong> Classify and prioritize issues using local language support and optional Gemini analysis.</li>
 </ul>
 
 <h3>⚙️ Tech Stack</h3>
-
 <p>
-React • Vite • Tailwind CSS • Node.js • Express.js • MongoDB • Mongoose • React Native • Expo • Leaflet • React Leaflet • Recharts • Zod • JWT • bcrypt • Helmet • Google Gemini API (Optional)
+React • Vite • Tailwind CSS • Node.js • Express.js • MongoDB • Mongoose • React Native • Expo • Leaflet • Recharts • Zod • JWT • Google Gemini API
 </p>
 
 <p>
-<strong>AI Approach:</strong>
-Local language classification, explainable rules, and optional Gemini analysis. AI-generated suggestions remain advisory and require human review.
-</p>
-
-<h3>🔗 Project Links</h3>
-
-<a href="https://nagrivanta-web-topaz.vercel.app/">
-  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel" alt="NagriVanta Live Demo"/>
-</a>
-
-<a href="https://github.com/naitik2043/NagriVanta">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="NagriVanta Source Code"/>
-</a>
-
-<a href="https://nagrivanta-api-iota.vercel.app/api/docs">
-  <img src="https://img.shields.io/badge/API%20Documentation-008080?style=for-the-badge" alt="NagriVanta API Documentation"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h2>🛡️ Abhed</h2>
-
-<p><strong>AI Agent Governance & Human Accountability Gateway</strong></p>
-
-<p>
-An accountability layer for AI agents that evaluates actions against deterministic policies, routes high-risk operations for human approval, and records decisions in a signed, tamper-evident audit ledger.
-</p>
-
-<h3>⚡ Key Features</h3>
-
-<ul>
-  <li>Deterministic policy evaluation.</li>
-  <li>Human-in-the-loop approval workflows.</li>
-  <li>SHA-256 action binding.</li>
-  <li>Signed, hash-chained audit ledger.</li>
-  <li>OpenAI-compatible AI gateway.</li>
-  <li>JavaScript SDK integration.</li>
-  <li>Per-agent key management and gateway-level pause controls.</li>
-  <li>62 automated tests.</li>
-</ul>
-
-<h3>⚙️ Tech Stack</h3>
-
-<p>
-Next.js • TypeScript • Node.js • Supabase • PostgreSQL • JavaScript SDK
+<strong>AI Approach:</strong> Local language classification, explainable rules, and optional Gemini analysis. AI-generated suggestions remain advisory and require human review.
 </p>
 
 <h3>🔗 Project Links</h3>
-
-<a href="https://abhed.vercel.app">
-  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel" alt="Abhed Live Demo"/>
-</a>
-
-<a href="https://github.com/naitik2043/Abhed">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="Abhed Source Code"/>
-</a>
+<a href="https://nagrivanta-web-topaz.vercel.app/">Live Demo</a> •
+<a href="https://github.com/naitik2043/NagriVanta">Source Code</a> •
+<a href="https://nagrivanta-api-iota.vercel.app/api/docs">API Documentation</a>
 
 </td>
-
 </tr>
 
 <tr>
@@ -261,184 +228,129 @@ Next.js • TypeScript • Node.js • Supabase • PostgreSQL • JavaScript SD
 <td width="50%" valign="top">
 
 <h2>🎵 MannKiDhun</h2>
-
 <p><strong>AI-Assisted Mood-Based Music Discovery Platform</strong></p>
 
-<p>
-MannKiDhun is a personalized music discovery platform that helps users explore music based on their mood, listening preferences, and musical interests. It combines manual mood selection, optional camera-based expression check-ins, and personalized recommendations within an interactive music experience.
-</p>
+<img src="./Preview/MannKiDhun.png" width="100%" alt="MannKiDhun Preview"/>
 
 <p>
-<strong>Model Transparency:</strong> Music playback relies on YouTube embeds and links rather than a native streaming service. Expression-based predictions are experimental, uncalibrated suggestions and should not be interpreted as validated emotion measurements. Model performance has not yet been evaluated on a labeled, subject-separated dataset.
+A personalized music discovery platform that helps users explore music based on their mood, listening preferences, and musical interests. It combines manual mood selection, optional camera-based expression check-ins, and personalized recommendations.
 </p>
 
-<h3>✨ Features</h3>
-
+<h3>✨ Key Features</h3>
 <ul>
-  <li><strong>Mood-Based Discovery:</strong> Discover music through manual mood selection.</li>
-  <li><strong>Expression Check-In:</strong> Optional five-frame camera-based expression analysis.</li>
-  <li><strong>Privacy-Conscious Camera Access:</strong> Camera access is disabled by default and requires user interaction.</li>
-  <li><strong>Expression Processing:</strong> Frame processing using MediaPipe and OpenCV.</li>
-  <li><strong>Personalized Recommendations:</strong> Explore music based on language, genre, artist, and listening preferences.</li>
-  <li><strong>AI Music Assistant:</strong> Interact with a natural-language assistant for music discovery.</li>
-  <li><strong>Personal Music Library:</strong> Save tracks, create playlists, and revisit listening history.</li>
-  <li><strong>Modern UI:</strong> Responsive interface with light and dark themes.</li>
+  <li><strong>Mood-Based Discovery:</strong> Explore personalized music recommendations based on mood, language, genre, and artist preferences.</li>
+  <li><strong>Computer Vision:</strong> Optional camera-based expression check-ins using MediaPipe and OpenCV.</li>
+  <li><strong>AI Music Assistant:</strong> Discover music through natural-language interaction, save tracks, and create playlists.</li>
 </ul>
 
-<h3>🛠️ Tech Stack</h3>
+<h3>⚙️ Tech Stack</h3>
+<p>
+React • Vite • Tailwind CSS • Python • Flask • SQLite • MediaPipe • OpenCV • TensorFlow • Keras
+</p>
 
-<p><strong>Frontend</strong></p>
-<p>React 18 · Vite · Tailwind CSS</p>
+<p>
+<strong>Model Transparency:</strong> Expression-based predictions are experimental and uncalibrated; they are not validated emotion measurements. Music playback uses YouTube embeds and links.
+</p>
 
-<p><strong>Backend</strong></p>
-<p>Python · Flask · SQLite</p>
-
-<p><strong>Machine Learning & Computer Vision</strong></p>
-<p>MediaPipe Holistic · OpenCV · TensorFlow · Keras</p>
-
-<h3>🌐 Live Demo</h3>
-
-<a href="https://mannkidhun.onrender.com/">
-  <img src="https://img.shields.io/badge/Live%20Demo-Visit%20MannKiDhun-000000?style=for-the-badge&logo=render" alt="Visit MannKiDhun Live Demo"/>
-</a>
-
-<h3>📂 Repository</h3>
-
-<a href="https://github.com/naitik2043/MannKiDhun">
-  <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github" alt="MannKiDhun Source Code"/>
-</a>
+<h3>🔗 Project Links</h3>
+<a href="https://mannkidhun.onrender.com/">Live Demo</a> •
+<a href="https://github.com/naitik2043/MannKiDhun">Source Code</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h2>📊 Data Science Journey</h2>
+<h2>🛡️ Abhed</h2>
+<p><strong>AI Agent Governance & Human Accountability Gateway</strong></p>
 
-<p><strong>Data Science, Machine Learning & Deep Learning Repository</strong></p>
+<img src="./Preview/Abhed.png" width="100%" alt="Abhed Preview"/>
 
 <p>
-A structured learning repository documenting my journey through Data Science, Machine Learning, Deep Learning, and Artificial Intelligence. It brings together organized Jupyter notebooks, practical implementations, learning notes, datasets, and mini projects.
+An accountability layer for AI agents that evaluates actions against deterministic policies, routes high-risk operations for human approval, and records decisions in a signed, tamper-evident audit ledger.
 </p>
 
-<h3>⚡ Key Highlights</h3>
-
+<h3>⚡ Key Features</h3>
 <ul>
-  <li>Structured Python programming fundamentals.</li>
-  <li>Numerical computing and data manipulation using NumPy and Pandas.</li>
-  <li>Data visualization with Matplotlib and Seaborn.</li>
-  <li>Data collection using Requests and BeautifulSoup.</li>
-  <li>Probability distributions and statistical foundations.</li>
-  <li>Machine Learning fundamentals and Scikit-Learn implementations.</li>
-  <li>Deep Learning and neural networks using TensorFlow and Keras.</li>
-  <li>Flask-based web development for Data Science applications.</li>
-  <li>Hands-on projects including House Price Prediction, Iris Classification, Smartphone Prediction, and MNIST Digit Classification.</li>
+  <li><strong>Deterministic Policy Engine:</strong> Evaluate AI agent actions against predefined governance policies.</li>
+  <li><strong>Human-in-the-Loop:</strong> Route sensitive operations for human approval before execution.</li>
+  <li><strong>Tamper-Evident Auditing:</strong> Maintain signed, hash-chained audit records with SHA-256 action binding.</li>
 </ul>
 
 <h3>⚙️ Tech Stack</h3>
-
 <p>
-Python • NumPy • Pandas • Matplotlib • Seaborn • Scikit-Learn • TensorFlow • Keras • Flask • Jupyter Notebook
-</p>
-
-<p>
-<strong>Learning Focus:</strong>
-Data Analysis • Data Preprocessing • Exploratory Data Analysis • Machine Learning • Deep Learning • Neural Networks • Model Evaluation
+Next.js • TypeScript • Node.js • Supabase • PostgreSQL • JavaScript SDK
 </p>
 
 <h3>🔗 Project Links</h3>
-
-<a href="https://github.com/naitik2043/data-science-journey">
-  <img src="https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github" alt="Data Science Journey Repository"/>
-</a>
+<a href="https://abhed.vercel.app">Live Demo</a> •
+<a href="https://github.com/naitik2043/Abhed">Source Code</a>
 
 </td>
-
 </tr>
 
 <tr>
 
 <td width="50%" valign="top">
 
-<h2>🌐 Portfolio Website</h2>
+<h2>📋 Paste Vault</h2>
+<p><strong>Private Developer Knowledge Management Platform</strong></p>
 
-<p><strong>Personal Developer Portfolio</strong></p>
+<img src="./Preview/Paste%20Vault.png" width="100%" alt="Paste Vault Preview"/>
 
 <p>
-A responsive portfolio website showcasing my technical skills, featured projects, education, achievements, certifications, and professional journey.
+A developer-focused workspace for managing code snippets, DSA solutions, technical notes, and revision history. It helps developers organize, search, revisit, and share their learning resources.
 </p>
 
 <h3>⚡ Key Features</h3>
-
 <ul>
-  <li>Responsive portfolio design.</li>
-  <li>Dedicated projects, skills, and education sections.</li>
-  <li>Light and dark themes.</li>
-  <li>Animated user interface interactions.</li>
-  <li>Contact form integration.</li>
-  <li>Professional project and certification showcase.</li>
+  <li><strong>Snippet Management:</strong> Create, edit, organize, and search code snippets with syntax highlighting.</li>
+  <li><strong>DSA Knowledge Tracking:</strong> Organize LeetCode solutions with problem metadata, approaches, and complexity notes.</li>
+  <li><strong>Revision & Organization:</strong> Manage version history, restore previous versions, pin important content, and share snippets.</li>
 </ul>
 
 <h3>⚙️ Tech Stack</h3>
-
 <p>
-React • Vite • JavaScript • Tailwind CSS • GSAP • React Three Fiber • EmailJS
+React • Vite • Redux Toolkit • Tailwind CSS • JavaScript
 </p>
 
 <h3>🔗 Project Links</h3>
-
-<a href="https://naitikgupta.vercel.app">
-  <img src="https://img.shields.io/badge/Live%20Portfolio-000000?style=for-the-badge&logo=vercel" alt="Portfolio Live Website"/>
-</a>
-
-<a href="https://github.com/naitik2043/naitik-portfolio">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="Portfolio Source Code"/>
-</a>
+<a href="https://paste-app-wine.vercel.app/">Live Demo</a> •
+<a href="https://github.com/naitik2043/Paste-App">Source Code</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h2>📋 PasteApp</h2>
+<h2>🌐 Personal Portfolio</h2>
+<p><strong>Interactive 3D Developer Portfolio</strong></p>
 
-<p><strong>Code & Text Management Application</strong></p>
+<img src="./Preview/Portfolio.png" width="100%" alt="Personal Portfolio Preview"/>
 
 <p>
-A React-based paste management application for creating, editing, organizing, searching, and analyzing code or text snippets through an intuitive interface.
+An interactive portfolio website showcasing my technical skills, projects, education, achievements, certifications, and professional journey through a modern 3D web experience.
 </p>
 
 <h3>⚡ Key Features</h3>
-
 <ul>
-  <li>Create and edit pastes.</li>
-  <li>Search by title and content.</li>
-  <li>Pin and unpin important pastes.</li>
-  <li>Dashboard analytics and view statistics.</li>
-  <li>Recently created and most-viewed sections.</li>
-  <li>Redux Toolkit state management.</li>
-  <li>System-aware and manually configurable dark mode.</li>
-  <li>Responsive navigation and interface.</li>
+  <li><strong>Interactive 3D Experience:</strong> Modern 3D elements and animations for an engaging browsing experience.</li>
+  <li><strong>Responsive Design:</strong> Optimized interface with smooth interactions across different screen sizes.</li>
+  <li><strong>Professional Showcase:</strong> Dedicated sections for projects, technical skills, education, achievements, and certifications.</li>
 </ul>
 
 <h3>⚙️ Tech Stack</h3>
-
 <p>
-React • Vite • Redux Toolkit • React Router DOM • Tailwind CSS • JavaScript • Local Storage
+React 19 • Vite • Tailwind CSS • Three.js • React Three Fiber • GSAP • EmailJS
 </p>
 
 <h3>🔗 Project Links</h3>
-
-<a href="https://paste-app-wine.vercel.app/">
-  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel" alt="PasteApp Live Demo"/>
-</a>
-
-<a href="https://github.com/naitik2043/Paste-App">
-  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github" alt="PasteApp Source Code"/>
-</a>
+<a href="https://naitikgupta.vercel.app">Live Portfolio</a> •
+<a href="https://github.com/naitik2043/naitik-portfolio">Source Code</a>
 
 </td>
-
 </tr>
 </table>
+
+---
 
 ---
 
@@ -447,7 +359,7 @@ React • Vite • Redux Toolkit • React Router DOM • Tailwind CSS • JavaS
 | Project | Description | Repository |
 |---|---|---|
 | 🏫 **ReUnix** | A React and TypeScript-based alumni networking frontend featuring student, alumni, and administrator dashboards, mentorship workflows, career opportunities, events, and protected routes. | [GitHub](https://github.com/naitik2043/ReUnix) |
-| 📈 **LeetCode Stats Visualizer** | A JavaScript application that retrieves and visualizes LeetCode statistics using the LeetCode GraphQL API. | [GitHub](https://github.com/naitik2043/leetcode-stats-visualizer) |
+| 📊 **Data Science Journey** | A structured learning repository containing 50+ Jupyter notebooks covering Python, NumPy, Pandas, data visualization, statistics, machine learning, deep learning, and practical implementations. | [GitHub](https://github.com/naitik2043/data-science-journey) |
 | 💻 **Codeforces Practice** | A collection of competitive programming solutions and algorithmic problem-solving implementations. | [GitHub](https://github.com/naitik2043/Codeforces) |
 
 ---
